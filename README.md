@@ -129,12 +129,3 @@ finance-dashboard/
 | localStorage | Data persistence |
 
 ---
-
-## 🔮 Possible Enhancements
-
-- Backend integration (REST/GraphQL)
-- Authentication with JWT
-- Budget goals and alerts
-- Recurring transaction detection
-- Multiple account/wallet support
-- PDF report generation
